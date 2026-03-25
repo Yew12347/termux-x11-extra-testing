@@ -35,7 +35,7 @@ jobs:
 
     # -------------------- ANDROID SDK (OLD CMDLINE TOOLS) --------------------
     - name: Set up Android SDK
-      uses: android-actions/setup-android@v3
+      uses: android-actions/setup-android@v4
       with:
         cmdline-tools-version: 9477386   # IMPORTANT: old version for Java 11
         accept-android-sdk-licenses: true
